@@ -9,5 +9,5 @@ Creating/using bitarrays in micropython:
 
 + 3x5 bitmap font:
   + from Brian Swetland / https://robey.lag.net/2010/01/23/tiny-monospace-font.html :
-![font2](https://user-images.githubusercontent.com/4381323/230845014-2f5b1cfa-21b1-459e-b09f-86db4f6dd19a.png)
-![font1](https://user-images.githubusercontent.com/4381323/230845018-602fbfe6-9521-44eb-9edd-6d32639b0af6.png)
+    + ![font2](https://user-images.githubusercontent.com/4381323/230845014-2f5b1cfa-21b1-459e-b09f-86db4f6dd19a.png)
+    + ![font1](https://user-images.githubusercontent.com/4381323/230845018-602fbfe6-9521-44eb-9edd-6d32639b0af6.png)
